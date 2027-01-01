@@ -11,11 +11,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Superzelle',de,Causes,#8e44ad,#8e44ad,1,0.1518015150671542
 'hail swath',en,Hazard,#e67e22,#ff6f61,1,0.1335748754700323
 'thunderstorm warning',en,Mitigation,#00ff00,#00ff00,3,0.1316236042160868
-'thunderstorm squall line',en,Hazard,#a89216,#636363,2,0.1293561336645203
 'hailstorm',en,Hazard,#e67e22,#756bb1,2,0.1285821134899532
 'hail supercells',en,Causes,#8e44ad,#bdb76b,1,0.1261444929601953
 'thunderstorm flood barriers',en,Mitigation,#33cc33,#7f7f7f,1,0.1219650240234678
 'Gewitterwarnung',de,Mitigation,#00ff00,#00ff00,1,0.1204924681858798
+'thunderstorm squall line',en,Hazard,#a89216,#636363,1,0.10995271361484227
 'thunderstorm early warning',en,Mitigation,#33cc33,#3182bd,2,0.1047978031620682
 'lightning and thunder',en,Hazard,#ff0000,#ff0000,3,0.1029989758238915
 'hail impact resistant roofing',en,Mitigation,#2ecc71,#6b6ecf,1,0.0967633533714482
@@ -45,7 +45,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'anvil clouds',en,Causes,#00ffff,#00ffff,1,0.0196494109939316
 'thunderstorm convection',en,Causes,#9e3215,#17becf,1,0.0171932963798385
 'Windscherung',de,Causes,#9e3215,#9e3215,1,0.0170630920619311
-'Dachschaden durch Hagel',de,Impacts,#2980b9,#2980b9,1,0.00926467785132804
+'Dachschaden durch Hagel',de,Impacts,#2980b9,#2980b9,1,0.009264677851328
 'thunderstorm building codes',en,Mitigation,#33cc33,#9c9ede,1,0.0079445511822033
 'Konvektion',de,Causes,#00ffff,#00ffff,1,0.0067741326401974
 'Nullgradgrenze',de,Causes,#8e44ad,#8e44ad,1,0.0048992325718599
